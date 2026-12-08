@@ -94,6 +94,6 @@ Throughout: explain in plain language, do not add features I did not ask for, sa
 
 ## Questions
 
-DM @tyrvo on Instagram.
+DM @tyrvo.tools on Instagram.
 
 Licence: CC BY 4.0 (see LICENSE).
